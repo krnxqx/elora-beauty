@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ÉLORA — салон краси у Києві. Волосся, макіяж, манікюр та онлайн-запис.">
+  <meta name="theme-color" content="#faf7f2">
+  <title>Онлайн-запис | ÉLORA Beauty Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="announcement" data-i18n="announcement">ПРОСТІР КРАСИ, ДЕ ПОЧИНАЄТЬСЯ ВАША ІСТОРІЯ</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="ÉLORA home">ÉLORA<span>✦</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html" class=""><span data-i18n="navHome">Головна</span></a>
+      <a href="services.html" class=""><span data-i18n="navServices">Послуги</span></a>
+      <a href="masters.html" class=""><span data-i18n="navMasters">Майстри</span></a>
+      <a href="booking.html" class="active"><span data-i18n="navBooking">Онлайн-запис</span></a>
+      <a href="contacts.html" class=""><span data-i18n="navContacts">Контакти</span></a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" type="button" aria-label="Change language">EN</button>
+      <a class="btn" href="booking.html" data-i18n="book">Записатися</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero"><div class="container"><div class="eyebrow">YOUR BEAUTY TIME</div><h1 data-lang-uk>Онлайн-запис</h1><h1 data-lang-en hidden>Book an appointment</h1><p data-lang-uk>Оберіть послугу та залиште контакти — ми зв'яжемося з вами, щоб підтвердити запис.</p><p data-lang-en hidden>Choose a service and leave your contact details. We'll get in touch to confirm your appointment.</p></div></section>
+  <section class="section"><div class="container"><div class="form-shell">
+    <form data-demo-form="booking">
+      <div class="form-grid">
+        <div class="form-field"><label for="name" data-lang-uk>Ваше ім'я *</label><label for="name" data-lang-en hidden>Your name *</label><input id="name" name="name" type="text" required autocomplete="name" placeholder="Наприклад, Анна" data-placeholder-uk="Наприклад, Анна" data-placeholder-en="e.g. Anna"></div>
+        <div class="form-field"><label for="phone" data-lang-uk>Номер телефону *</label><label for="phone" data-lang-en hidden>Phone number *</label><input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+380" data-placeholder-uk="+380" data-placeholder-en="+380"></div>
+        <div class="form-field"><label for="category" data-lang-uk>Категорія *</label><label for="category" data-lang-en hidden>Category *</label><select id="category" name="category" required><option value="" data-lang-uk>Оберіть категорію</option><option value="" data-lang-en hidden>Choose a category</option><option>Волосся / Hair</option><option>Макіяж / Makeup</option><option>Манікюр / Nails</option></select></div>
+        <div class="form-field"><label for="service" data-lang-uk>Послуга *</label><label for="service" data-lang-en hidden>Service *</label><select id="service" name="service" required><option value="" data-lang-uk>Оберіть послугу</option><option value="" data-lang-en hidden>Choose a service</option><option>Стрижка жіноча — 1 200 грн</option><option>Стрижка чоловіча — 650 грн</option><option>Укладка — 900 грн</option><option>Фарбування в один тон — 2 200 грн</option><option>Складне фарбування / AirTouch — від 3 200 грн</option><option>Денний / нюдовий макіяж — 1 100 грн</option><option>Вечірній макіяж — 1 600 грн</option><option>Макіяж для фотосесії / нареченої — 2 500 грн</option><option>Манікюр без покриття — 550 грн</option><option>Манікюр + гель-лак — 950 грн</option><option>Зняття гель-лаку — 250 грн</option></select></div>
+        <div class="form-field"><label for="master" data-lang-uk>Майстер</label><label for="master" data-lang-en hidden>Specialist</label><select id="master" name="master"><option>Не має значення / Any</option><option>Анастасія — Hair stylist</option><option>Софія — Makeup artist</option><option>Вікторія — Nail artist</option></select></div>
+        <div class="form-field"><label for="date" data-lang-uk>Бажана дата *</label><label for="date" data-lang-en hidden>Preferred date *</label><input id="date" name="date" type="date" required></div>
+        <div class="form-field"><label for="time" data-lang-uk>Бажаний час *</label><label for="time" data-lang-en hidden>Preferred time *</label><select id="time" name="time" required><option value="">—</option><option>09:00</option><option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option></select></div>
+        <div class="form-field full"><label for="comment" data-lang-uk>Коментар (необов'язково)</label><label for="comment" data-lang-en hidden>Note (optional)</label><textarea id="comment" name="comment" data-placeholder-uk="Розкажіть про ваші побажання..." data-placeholder-en="Tell us about your preferences..." placeholder="Розкажіть про ваші побажання..."></textarea></div>
+      </div>
+      <button class="btn form-submit" type="submit" data-lang-uk>Надіслати заявку ↗</button><button class="btn form-submit" type="submit" data-lang-en hidden>Send request ↗</button>
+      <p class="form-hint" data-lang-uk>* Це демонстраційна форма: заявка не надсилається до салону та не зберігається.</p><p class="form-hint" data-lang-en hidden>* This is a demo form: requests are not sent to the salon or stored.</p>
+      <div class="form-message" role="status" aria-live="polite"></div>
+    </form>
+  </div></div></section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">ÉLORA<span>✦</span></a>
+        <p data-i18n="footerText">Простір краси, турботи та натхнення. Дозвольте собі трохи більше любові до себе.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footerExplore">НАВІГАЦІЯ</h4>
+        <a href="index.html" data-i18n="navHome">Головна</a>
+        <a href="services.html" data-i18n="navServices">Послуги</a>
+        <a href="masters.html" data-i18n="navMasters">Майстри</a>
+        <a href="booking.html" data-i18n="navBooking">Онлайн-запис</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footerContact">ЗВ'ЯЗАТИСЯ З НАМИ</h4>
+        <a href="tel:+380689210866">+38 068 921 08 66</a>
+        <a href="mailto:kkutsa228@gmail.com">kkutsa228@gmail.com</a>
+        <p>Київ, вул. Шота Руставелі, 16</p>
+        <p>Щодня: 9:00–21:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Куца Каріна, 2026 · kkutsa228@gmail.com</span>
+      <span data-i18n="footerRights">Усі права захищені.</span>
+    </div>
+  </div>
+</footer>
+<a class="btn mobile-booking" href="booking.html" data-i18n="book">Записатися</a>
+<script src="js/script.js"></script>
+</body>
+</html>
